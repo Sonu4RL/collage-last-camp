@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Game World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>🏎️ CAR GAME WORLD</h1>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>WELCOME TO CAR GAME WORLD</h2>
+        <p>Discover exciting types of popular car games!</p>
+        <a href="#games" class="btn">Explore Games</a>
+    </section>
+
+    <section class="container" id="games">
+        <h2>🔥 Popular Car Game Types</h2>
+
+        <input type="text" id="search"
+        placeholder="Search car games...">
+
+        <div class="games" id="gameList">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800" alt="Racing car">
+                <h3>Racing Games</h3>
+                <p>Race against opponents at high speeds and become the champion.</p>
+                <button onclick="showInfo('Racing Games')">Explore</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Driving car">
+                <h3>Driving Games</h3>
+                <p>Enjoy driving different cars on roads and highways.</p>
+                <button onclick="showInfo('Driving Games')">Explore</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?w=800" alt="Drifting car">
+                <h3>Drift Games</h3>
+                <p>Perform amazing drifts and control your car around corners.</p>
+                <button onclick="showInfo('Drift Games')">Explore</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=800" alt="Parking car">
+                <h3>Parking Games</h3>
+                <p>Park your car carefully in difficult parking spaces.</p>
+                <button onclick="showInfo('Parking Games')">Explore</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800" alt="Sports car">
+                <h3>Open World Games</h3>
+                <p>Explore cities, mountains, roads, and exciting locations.</p>
+                <button onclick="showInfo('Open World Games')">Explore</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=800" alt="Supercar">
+                <h3>Stunt Games</h3>
+                <p>Perform crazy jumps, flips, and amazing car tricks.</p>
+                <button onclick="showInfo('Stunt Games')">Explore</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?w=800" alt="Car simulator">
+                <h3>Simulation Games</h3>
+                <p>Experience realistic driving and vehicle controls.</p>
+                <button onclick="showInfo('Simulation Games')">Explore</button>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=800" alt="Multiplayer car">
+                <h3>Multiplayer Games</h3>
+                <p>Play and compete with your friends online.</p>
+                <button onclick="showInfo('Multiplayer Games')">Explore</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Car Game World</h2>
+        <p>
+            Car Game World is a website where you can discover
+            different types of exciting car games.
+            Explore racing, drifting, parking, simulation,
+            and many more gaming categories.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Car Game World | All Rights Reserved 🏁</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
